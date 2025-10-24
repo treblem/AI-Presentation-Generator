@@ -1,0 +1,7 @@
+{
+  "name": "AI Presentation Generator",
+  "description": "An AI-powered tool that automatically generates a PowerPoint presentation from pasted lesson text, complete with AI-generated images and optional voice narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
